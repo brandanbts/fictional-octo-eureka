@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Redirecting to App...</title>
+  <meta charset="utf-8" />
+  <script>
+    // Optional: extract query params to forward them to the app
+    const params = new URLSearchParams(window.location.search);
+    const paymentIntent = params.get("payment_intent");
+    const redirectStatus = params.get("redirect_status");
+
+    const appUrl = `bcyclemobilealpha://`;
+    window.location = appUrl;
+  </script>
+</head>
+<body>
+  <p>Redirecting to app...</p>
+</body>
+</html>
